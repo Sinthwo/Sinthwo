@@ -23,8 +23,6 @@ My goal is to become a skilled Cloud Engineer with a broad understanding of the 
 
 I'm here to learn, build, share what I discover and have a lot of fun along the way.
 
-> Building stuff is education, not a waste of money. 😊
-
 ## 🛠️ Technologies & Interests
 
 <p align="center">
